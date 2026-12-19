@@ -1,0 +1,5 @@
+{
+  "name": "export-templates",
+  "owner": {"name": "EximAgent"},
+  "plugins": [{"name": "export-templates", "source": "./", "description": "Quotation and export email templates that agree with each other: fill the placeholders from the buyer's request."}]
+}

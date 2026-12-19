@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Export template front matter",
+  "type": "object",
+  "required": ["id", "type", "title", "use_case", "stage", "step", "language", "version", "updated", "source", "last_reviewed", "review_by", "placeholders"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+$", "description": "Stable id; never changes"},
+    "type": {"enum": ["quotation", "invoice", "email"]},
+    "title": {"type": "string"},
+    "use_case": {"type": "string", "description": "When to use it, one sentence"},
+    "stage": {"enum": ["quote", "order", "after-order"], "description": "Stage of the sale"},
+    "step": {"type": "integer", "description": "Order within the sale"},
+    "carries": {"type": "string", "description": "Id of the paper an email sends; the email repeats its terms"},
+    "language": {"type": "string", "description": "BCP 47 tag, such as en"},
+    "incoterms": {"description": "any, or a list of Incoterms rules the template fits", "oneOf": [{"const": "any"}, {"type": "array", "items": {"type": "string"}}]},
+    "version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "updated": {"type": "string", "format": "date"},
+    "source": {"type": "array", "description": "The official texts the template follows, checked by hand at last_reviewed", "items": {"type": "object", "required": ["title", "url"], "properties": {"title": {"type": "string"}, "url": {"type": "string", "format": "uri"}}}},
+    "last_reviewed": {"type": "string", "format": "date", "description": "When someone last checked it against its sources; the build warns after 90 days"},
+    "review_by": {"type": "string", "description": "Who reviews it"},
+    "search": {"type": "array", "items": {"type": "string"}, "description": "What people search for it"},
+    "subject": {"type": "string", "description": "Email subject, with placeholders"},
+    "page": {"type": "string", "format": "uri", "description": "Its page on eximagent.ai, once live"},
+    "files": {"type": "array", "items": {"type": "string", "format": "uri"}},
+    "placeholders": {"type": "array", "items": {"type": "object", "required": ["name", "label"],
+      "properties": {"name": {"type": "string", "pattern": "^[a-z0-9_]+$"}, "label": {"type": "string"}}}}
+  }
+}

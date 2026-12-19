@@ -1,0 +1,44 @@
+# One example sale. Every template fills its placeholders from here, so the emails and papers always agree.
+# Sample names and prices: not a real company or a real price.
+id: coffee-sale
+title: Example sale, Robusta green coffee, Hanoi to Hamburg
+sample: true
+values:
+  seller_company: Sample Coffee Export Co.
+  seller_city: Hanoi, Vietnam
+  sender_name: Your name
+  sender_role: Sales
+  buyer_company: Sample Roasters GmbH
+  buyer_city: Hamburg, Germany
+  buyer_contact: purchasing team
+  rfq_no: RFQ 2026-118
+  rfq_date: 20 November 2026
+  quotation_no: Q-2026-031
+  quotation_date: 27 November 2026
+  goods: Robusta green coffee, grade 2, screen 16
+  goods_short: Robusta green coffee
+  hs_code: "0901.11"
+  quantity: 19,200 kg
+  packing: 320 jute bags of 60 kg
+  currency: USD
+  unit_price: USD 4.00 per kg
+  total: USD 76,800.00
+  incoterm: CIF
+  named_place: Hamburg
+  incoterms_version: Incoterms® 2020
+  payment_terms: cash against documents
+  shipment: January 2027
+  container: one 20′ container
+  valid_until: 4 December 2026
+  followup_date: 1 December 2026
+  sample_size: 300 g
+  courier: your courier
+  tracking_no: tracking number
+  po_no: PO-4471
+  po_date: 4 December 2026
+  proforma_no: PI-2026-014
+  new_price: USD 4.20 per kg
+  new_quotation_no: Q-2027-004
+  new_total: USD 80,640.00
+  change_from: February 2027 shipments
+  change_reason: the reason, in one line

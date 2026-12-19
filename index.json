@@ -1,0 +1,376 @@
+{
+  "name": "Export templates",
+  "version": "0.1.0",
+  "updated": "2026-12-19",
+  "homepage": "https://eximagent.ai/academy/templates",
+  "placeholder_syntax": "{{name}}",
+  "templates": [
+    {
+      "id": "export-quotation",
+      "type": "quotation",
+      "title": "Export quotation",
+      "use_case": "Offer a price to a foreign buyer, with the Incoterm, payment, shipment and the date the price holds.",
+      "stage": "quote",
+      "step": 1,
+      "language": "en",
+      "incoterms": "any",
+      "version": "1.0.0",
+      "updated": "2026-12-19",
+      "last_reviewed": "2026-12-14",
+      "source": [
+        {
+          "title": "trade.gov: Pro forma invoice",
+          "url": "https://www.trade.gov/pro-forma-invoice"
+        },
+        {
+          "title": "ICC: Incoterms® 2020",
+          "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
+        },
+        {
+          "title": "trade.gov: Methods of payment",
+          "url": "https://www.trade.gov/methods-payment"
+        }
+      ],
+      "search": [
+        "quotation format",
+        "quote template",
+        "quotation template"
+      ],
+      "page": "https://eximagent.ai/academy/templates/export-quotation",
+      "files": [
+        "https://eximagent.ai/academy/assets/templates/export-quotation-template.docx",
+        "https://eximagent.ai/academy/assets/templates/export-quotation-template.xlsx",
+        "https://eximagent.ai/academy/assets/templates/export-quotation-template.pdf"
+      ],
+      "path": "templates/quotations/export-quotation.md",
+      "placeholders": [
+        "seller_company",
+        "seller_city",
+        "quotation_no",
+        "quotation_date",
+        "rfq_no",
+        "buyer_company",
+        "buyer_city",
+        "goods",
+        "hs_code",
+        "quantity",
+        "unit_price",
+        "total",
+        "incoterm",
+        "named_place",
+        "incoterms_version",
+        "payment_terms",
+        "shipment",
+        "valid_until"
+      ]
+    },
+    {
+      "id": "proforma-invoice",
+      "type": "invoice",
+      "title": "Proforma invoice",
+      "use_case": "Set out the agreed deal as an invoice before shipment, for the buyer to order, pay in advance or open a letter of credit.",
+      "stage": "order",
+      "step": 4,
+      "language": "en",
+      "incoterms": "any",
+      "version": "1.0.0",
+      "updated": "2026-12-19",
+      "last_reviewed": "2026-12-14",
+      "source": [
+        {
+          "title": "trade.gov: Pro forma invoice",
+          "url": "https://www.trade.gov/pro-forma-invoice"
+        },
+        {
+          "title": "trade.gov: Common export documents",
+          "url": "https://www.trade.gov/common-export-documents"
+        },
+        {
+          "title": "ICC: Incoterms® 2020",
+          "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
+        }
+      ],
+      "search": [
+        "proforma invoice format",
+        "proforma invoice template"
+      ],
+      "page": "https://eximagent.ai/academy/templates/proforma-invoice",
+      "files": [
+        "https://eximagent.ai/academy/assets/templates/proforma-invoice-template.docx",
+        "https://eximagent.ai/academy/assets/templates/proforma-invoice-template.xlsx",
+        "https://eximagent.ai/academy/assets/templates/proforma-invoice-template.pdf"
+      ],
+      "path": "templates/invoices/proforma-invoice.md",
+      "placeholders": [
+        "seller_company",
+        "seller_city",
+        "proforma_no",
+        "quotation_date",
+        "rfq_no",
+        "buyer_company",
+        "buyer_city",
+        "goods",
+        "hs_code",
+        "quantity",
+        "unit_price",
+        "total",
+        "incoterm",
+        "named_place",
+        "incoterms_version",
+        "payment_terms",
+        "shipment"
+      ]
+    },
+    {
+      "id": "quotation-email",
+      "type": "email",
+      "title": "Quotation email",
+      "use_case": "Send your price to a buyer who asked for a quotation, with the quotation attached.",
+      "stage": "quote",
+      "step": 1,
+      "carries": "export-quotation",
+      "language": "en",
+      "incoterms": "any",
+      "version": "1.0.0",
+      "updated": "2026-12-19",
+      "last_reviewed": "2026-12-19",
+      "source": [
+        {
+          "title": "ICC: Incoterms® 2020",
+          "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
+        },
+        {
+          "title": "trade.gov: Methods of payment",
+          "url": "https://www.trade.gov/methods-payment"
+        }
+      ],
+      "search": [
+        "quotation mail",
+        "quotation mail format",
+        "quotation email"
+      ],
+      "path": "templates/emails/quotation-email.md",
+      "placeholders": [
+        "buyer_contact",
+        "rfq_no",
+        "rfq_date",
+        "quotation_no",
+        "goods",
+        "goods_short",
+        "quantity",
+        "packing",
+        "unit_price",
+        "incoterm",
+        "named_place",
+        "incoterms_version",
+        "total",
+        "payment_terms",
+        "shipment",
+        "container",
+        "valid_until",
+        "sender_name",
+        "sender_role",
+        "seller_company",
+        "seller_city"
+      ]
+    },
+    {
+      "id": "quote-follow-up-email",
+      "type": "email",
+      "title": "Quote follow-up email",
+      "use_case": "Follow up on a quotation before its price stops being valid.",
+      "stage": "quote",
+      "step": 2,
+      "carries": "export-quotation",
+      "language": "en",
+      "incoterms": "any",
+      "version": "1.0.0",
+      "updated": "2026-12-19",
+      "last_reviewed": "2026-12-19",
+      "source": [
+        {
+          "title": "ICC: Incoterms® 2020",
+          "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
+        },
+        {
+          "title": "trade.gov: Methods of payment",
+          "url": "https://www.trade.gov/methods-payment"
+        }
+      ],
+      "search": [
+        "quote follow up email",
+        "follow up email after quotation",
+        "how to follow up on a quote"
+      ],
+      "path": "templates/emails/quote-follow-up-email.md",
+      "placeholders": [
+        "buyer_contact",
+        "quotation_no",
+        "quantity",
+        "goods_short",
+        "unit_price",
+        "incoterm",
+        "named_place",
+        "valid_until",
+        "shipment",
+        "sender_name",
+        "sender_role",
+        "seller_company",
+        "seller_city"
+      ]
+    },
+    {
+      "id": "sample-request-reply",
+      "type": "email",
+      "title": "Reply to a sample request",
+      "use_case": "Tell a buyer that the sample they asked for is on its way, and tie it to your quotation.",
+      "stage": "quote",
+      "step": 3,
+      "carries": "export-quotation",
+      "language": "en",
+      "incoterms": "any",
+      "version": "1.0.0",
+      "updated": "2026-12-19",
+      "last_reviewed": "2026-12-19",
+      "source": [
+        {
+          "title": "ICC: Incoterms® 2020",
+          "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
+        },
+        {
+          "title": "trade.gov: Methods of payment",
+          "url": "https://www.trade.gov/methods-payment"
+        }
+      ],
+      "search": [
+        "sample request email",
+        "sample follow up email"
+      ],
+      "path": "templates/emails/sample-request-reply.md",
+      "placeholders": [
+        "buyer_contact",
+        "rfq_no",
+        "goods_short",
+        "sample_size",
+        "courier",
+        "tracking_no",
+        "quotation_no",
+        "goods",
+        "quantity",
+        "unit_price",
+        "incoterm",
+        "named_place",
+        "valid_until",
+        "sender_name",
+        "sender_role",
+        "seller_company",
+        "seller_city"
+      ]
+    },
+    {
+      "id": "order-confirmation-email",
+      "type": "email",
+      "title": "Order confirmation email",
+      "use_case": "Confirm a buyer's purchase order on the terms of your proforma invoice.",
+      "stage": "order",
+      "step": 4,
+      "carries": "proforma-invoice",
+      "language": "en",
+      "incoterms": "any",
+      "version": "1.0.0",
+      "updated": "2026-12-19",
+      "last_reviewed": "2026-12-19",
+      "source": [
+        {
+          "title": "ICC: Incoterms® 2020",
+          "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
+        },
+        {
+          "title": "trade.gov: Methods of payment",
+          "url": "https://www.trade.gov/methods-payment"
+        }
+      ],
+      "search": [
+        "order confirmation email to buyer",
+        "order confirmation email"
+      ],
+      "path": "templates/emails/order-confirmation-email.md",
+      "placeholders": [
+        "buyer_contact",
+        "po_no",
+        "po_date",
+        "proforma_no",
+        "quantity",
+        "goods",
+        "unit_price",
+        "incoterm",
+        "named_place",
+        "total",
+        "payment_terms",
+        "shipment",
+        "container",
+        "sender_name",
+        "sender_role",
+        "seller_company",
+        "seller_city"
+      ]
+    },
+    {
+      "id": "price-change-notice",
+      "type": "email",
+      "title": "Price change notice",
+      "use_case": "Tell a buyer about a new price, from which shipment it applies, and that open orders keep their price.",
+      "stage": "after-order",
+      "step": 5,
+      "carries": "export-quotation",
+      "language": "en",
+      "incoterms": "any",
+      "version": "1.0.0",
+      "updated": "2026-12-19",
+      "last_reviewed": "2026-12-19",
+      "source": [
+        {
+          "title": "ICC: Incoterms® 2020",
+          "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
+        },
+        {
+          "title": "trade.gov: Methods of payment",
+          "url": "https://www.trade.gov/methods-payment"
+        }
+      ],
+      "search": [
+        "price increase letter",
+        "price increase email to customers"
+      ],
+      "path": "templates/emails/price-change-notice.md",
+      "placeholders": [
+        "buyer_contact",
+        "change_from",
+        "goods",
+        "goods_short",
+        "new_price",
+        "incoterm",
+        "named_place",
+        "change_reason",
+        "po_no",
+        "unit_price",
+        "new_quotation_no",
+        "quantity",
+        "new_total",
+        "sender_name",
+        "sender_role",
+        "seller_company",
+        "seller_city"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "coffee-sale",
+      "title": "Example sale, Robusta green coffee, Hanoi to Hamburg",
+      "path": "examples/coffee-sale.yaml",
+      "sample": true
+    }
+  ],
+  "license": "CC0-1.0"
+}

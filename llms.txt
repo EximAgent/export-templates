@@ -1,0 +1,27 @@
+# Export templates
+
+> Quotation and export email templates for exporters and their AI agents. One file per template, Markdown with YAML front matter, `{{placeholders}}` filled from the buyer's request. Index: https://raw.githubusercontent.com/EximAgent/export-templates/main/index.json
+
+Fill every placeholder listed in a template's front matter. Keep the terms (price, Incoterm with named place, total, validity) the same in an email and the paper it carries. The example sale in `examples/` uses sample names and prices.
+
+## Quotations
+
+- [Export quotation](https://raw.githubusercontent.com/EximAgent/export-templates/main/templates/quotations/export-quotation.md): Offer a price to a foreign buyer, with the Incoterm, payment, shipment and the date the price holds.
+
+## Invoices
+
+- [Proforma invoice](https://raw.githubusercontent.com/EximAgent/export-templates/main/templates/invoices/proforma-invoice.md): Set out the agreed deal as an invoice before shipment, for the buyer to order, pay in advance or open a letter of credit.
+
+## Emails
+
+- [Quotation email](https://raw.githubusercontent.com/EximAgent/export-templates/main/templates/emails/quotation-email.md): Send your price to a buyer who asked for a quotation, with the quotation attached.
+- [Quote follow-up email](https://raw.githubusercontent.com/EximAgent/export-templates/main/templates/emails/quote-follow-up-email.md): Follow up on a quotation before its price stops being valid.
+- [Reply to a sample request](https://raw.githubusercontent.com/EximAgent/export-templates/main/templates/emails/sample-request-reply.md): Tell a buyer that the sample they asked for is on its way, and tie it to your quotation.
+- [Order confirmation email](https://raw.githubusercontent.com/EximAgent/export-templates/main/templates/emails/order-confirmation-email.md): Confirm a buyer's purchase order on the terms of your proforma invoice.
+- [Price change notice](https://raw.githubusercontent.com/EximAgent/export-templates/main/templates/emails/price-change-notice.md): Tell a buyer about a new price, from which shipment it applies, and that open orders keep their price.
+
+## More
+
+- [Front matter schema](https://raw.githubusercontent.com/EximAgent/export-templates/main/schema/template.schema.json): fields every template has
+- [Example sale](https://raw.githubusercontent.com/EximAgent/export-templates/main/examples/coffee-sale.yaml): the values the filled examples use
+- [Pages for people](https://eximagent.ai/academy/templates): the same templates on eximagent.ai
